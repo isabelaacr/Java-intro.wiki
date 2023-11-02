@@ -1,4 +1,6 @@
-Welcome to the Java-intro wiki!
+Welcome to the Java-intro wiki! 
+
+# Introdução ao curso de computação!
 
 ## Lógica e programação
   Pode-se dizer que lógica é a capacidade de ordenar coerentemente nosso raciocínio e nossas ações de forma a alcançar algum objetivo desejado e programação, segundo o dicionário Aurélio, é a ciência ou técnica de elaboração de programas de computador. Sendo assim, um computador é uma máquina capaz de realizar operações a partir de programas previamente preparados (Ferreira, 2004) e um programa é a sequência de instruções para que o computador as realize.
@@ -24,4 +26,37 @@ Welcome to the Java-intro wiki!
 ![1 1-organizaÃ§Ã£o do hardware](https://github.com/isabelaacr/Java-intro/assets/118640598/1d7c8379-8ab5-4897-b26f-7550c1a2aaee)
 
 ### Unidade de entrada e saída
+Responsável pela comunicação com o mundo exterior.
+
+##### Dispositivos de entrada
+- teclado, para entrada de caracteres (letras, números e outros símbolos);
+- mouse, para indicação de posições na tela do computador;
+- scanner, para entrada de imagens e textos impressos;
+- microfone, para entrada de sons.
+
+##### Dispositivos de saída
+- monitor de vídeo, para exibição de imagens e texto;
+- impressora, para exibição em papel de imagens e texto;
+- caixas de som, para saída de sons.
+
+![1 2 entrada e saÃ_da](https://github.com/isabelaacr/Java-intro/assets/118640598/703fbb89-ccd3-4c53-a30e-118eb76b3ad1)
+
+### Unidade de armazenamento
+Responsável por guardar os dados manipulados pelo software e também por armazenar suas instruções. Ela é formada por dois tipos de dispositivos: voláteis e não-voláteis.
+
+#### Dispositivos de armazenamento voláteis 
+Têm seu conteúdo apagado quando deixam de receber energia elétrica.
+ 
+##### Exemplo: memória RAM (Random Access Memory – Memória de Acesso Aleatório)
+
+#### Dispositivos de armazenamento não voláteis 
+Mantêm seu conteúdo mesmo quando não recebem energia elétrica. São utilizados pelo software para armazenamento em longo prazo, para que os dados continuem gravados mesmo após o término de sua execução. 
+
+### Unidade central de processamento / CPU (Central Processing Unit) 
+É o cérebro do computador. O dispositivo de hardware que compõe essa unidade é o microprocessador. A função do processador é garantir que as instruções do programa sejam executadas da forma correta
+
+![09-computador hipotÃ©tico](https://github.com/isabelaacr/Java-intro/assets/118640598/e957cb53-f76a-4c06-9801-daf724bac09a)
+
+
+
 

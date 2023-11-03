@@ -118,3 +118,15 @@ Resto da Divisão | %
 <!--EndFragment-->
 </body>
 </html>
+
+## Saída de dados
+Quando System.out.println completa sua tarefa, automaticamente posiciona o cursor de saída (o lugar onde o próximo caractere será exibido na tela, geralmente indicado com um traço piscante) no início da próxima linha na janela de comando do terminal.
+
+Abaixo seguem os principais padrões que podem ser utilizados:
+
+%% - mostra um sinal de % (não é necessário informar nenhuma variável ou expressão para substituí-lo).
+%d - permite mostrar valores inteiros.
+%f - permite mostrar valores reais. É possível especificar quantas casas decimais se deseja colocar a vírgula. Por exemplo, “%.2f” mostraria um número com duas casas após a vírgula e “%.5f” mostraria um número com 5 casas após a vírgula. Se o número tiver menos casas do que o especificado, será completado com zeros à direita. Se tiver mais dígitos do que o especificado, será arredondado para o número de dígitos desejado.
+%b - permite mostrar um valor lógico.
+%c - permite mostrar um valor caractere.
+%s - permite mostrar um valor literal.

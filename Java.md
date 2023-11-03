@@ -81,4 +81,40 @@ literal | String | variável |  
 </body>
 </html>
 
+## Entrada de dados
 
+<html>
+<body>
+<!--StartFragment-->
+
+Método | Converte de String para
+-- | --
+Boolean.parseBoolean | boolean
+Byte.parseByte | byte
+Double.parseDouble | double
+Float.parseFloat | float
+Integer.parseInt | int
+Long.parseLong | long
+Short.parseShort | short
+
+<!--EndFragment-->
+</body>
+</html>
+
+## Expressões
+
+<html>
+<body>
+<!--StartFragment-->
+
+Operador | Símbolo em Java
+-- | -- 
+Adição | +
+Subtração | -
+Multiplicação | *
+Divisão | /
+Resto da Divisão | %
+
+<!--EndFragment-->
+</body>
+</html>

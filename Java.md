@@ -63,4 +63,22 @@ public class Exemplo01 {
 }
 ```
 
+## Tipos em algoritmos
+
+<html>
+<body>
+<!--StartFragment-->
+
+Tipos em Algoritmos | Tipos em Java | Tamanho em bits | Valores
+-- | -- | -- | --
+inteiro | byteshortintlong | 8163264 | -128 a +127 (-2^7 a 2^7-1); -2^15 a 2^15-1; -2^31 a 2^31-1; -2^63 a 2^63-1
+real | float      double | 32      64 | Intervalo negativo:-3,40e+38 a-1,40e-45     Intervalo positivo: 1,40e-45 a 3,40e+38 Intervalo negativo:-1,79e+308 a-4,94e-324    Intervalo positivo:4,94e-324 a 1,79e+308
+lógico | boolean | 8 | true ou false
+caractere | char | 16 | Conjunto de caracteres Unicode ISSO
+literal | String | variável |  
+
+<!--EndFragment-->
+</body>
+</html>
+
 

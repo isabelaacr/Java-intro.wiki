@@ -16,12 +16,51 @@ public class OlaMundo {
 } 
 ```
 
+![public static void main(String  args) {](https://github.com/isabelaacr/Java-intro/assets/118640598/0acd8eec-590a-4d94-bdad-4c15f61296f1)
+
+
 O JDK é formado por diversas ferramentas de linha de comando, executadas através do prompt de comando do Windows ou de um terminal shell do Linux. 
 
 ##### Abaixo segue uma lista com algumas dessas ferramentas:
 
 - javac, o compilador Java
 - java, a JVM em linha de comando para a execução de programas compilados em bytecode.
-- jdb, um programa de depuração (análise do código do programa a fim de localizar erros) simples em linha de comando.
+- jdb, um programa de depuração (análise do código do programa a fim de localizar erros) simples  em linha de comando.
 - javadoc, um programa que varre os arquivos fonte de nossa aplicação gerando uma documentação do código em HTML.
 - jar, um programa para arquivar os arquivos de uma aplicação Java em um arquivo JAR. Esses arquivos são uma extensão do formato ZIP, e podem ser executados diretamente pela JVM, caso contenham uma aplicação executável.
+
+![4-algoritmo](https://github.com/isabelaacr/Java-intro/assets/118640598/842b37c7-4f31-4e24-a6ac-29731ad493d1)
+
+## Estrutura Básica de um Programa Java
+
+#### Exemplo:
+
+```Java
+public class Exemplo01 { 
+
+// Primeira linha define uma classe, a palavra public denota que a classe pode ser acessada fora do arquivo que foi definida
+
+// O conteúdo da classe deve ser sempre envolvido por chaves ({ })
+
+     public static void main(String[] args) { 
+
+          double N1, N2, N3, N4, RES;     
+
+          N1 = Double.parseDouble(System.console().readLine());
+
+          N2 = Double.parseDouble(System.console().readLine());
+
+          N3 = Double.parseDouble(System.console().readLine());
+
+          N4 = Double.parseDouble(System.console().readLine());
+
+          RES = (N1 + N2 + N3 + N4) / 4;       
+
+          System.out.println(RES);
+
+     }
+
+}
+```
+
+

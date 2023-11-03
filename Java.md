@@ -19,8 +19,8 @@ O JDK é formado por diversas ferramentas de linha de comando, executadas atrav�
 
 ##### Abaixo segue uma lista com algumas dessas ferramentas:
 
-javac, o compilador Java.
-java, a JVM em linha de comando para a execução de programas compilados em bytecode.
-jdb, um programa de depuração (análise do código do programa a fim de localizar erros) simples em linha de comando.
-javadoc, um programa que varre os arquivos fonte de nossa aplicação gerando uma documentação do código em HTML.
-jar, um programa para arquivar os arquivos de uma aplicação Java em um arquivo JAR. Esses arquivos são uma extensão do formato ZIP, e podem ser executados diretamente pela JVM, caso contenham uma aplicação executável.
+**javac, o compilador Java**
+**java, a JVM em linha de comando para a execução de programas compilados em bytecode.**
+**jdb, um programa de depuração (análise do código do programa a fim de localizar erros) simples em linha de comando.**
+**javadoc, um programa que varre os arquivos fonte de nossa aplicação gerando uma documentação do código em HTML.**
+**jar, um programa para arquivar os arquivos de uma aplicação Java em um arquivo JAR. Esses arquivos são uma extensão do formato ZIP, e podem ser executados diretamente pela JVM, caso contenham uma aplicação executável.**

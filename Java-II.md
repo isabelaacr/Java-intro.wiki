@@ -18,7 +18,11 @@ Negação | não | !
 Conjunção | e | &&
 Disjunção | ou | \|\|
 
-<br class="Apple-interchange-newline"><!--EndFragment-->
-</body>
-</html>
+## Estruturas de repetição
+
+while (teste) {
+    conjunto de instruções
+}
+
+Observar que: Se as chaves não forem utilizadas, o conjunto de instruções conterá apenas os comandos que estiverem entre o fechamento do parêntese do teste até o primeiro ponto-e-vírgula que aparecer.  
 
